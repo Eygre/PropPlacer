@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3089639815610570817}
   - component: {fileID: 4960882253347409134}
   - component: {fileID: 997893966828513196}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -106,7 +106,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3351329591760587709}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Lamp
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -142,7 +142,7 @@ GameObject:
   - component: {fileID: 5564811624725680840}
   - component: {fileID: 3568727817359597712}
   - component: {fileID: 2384047108076579726}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cylinder
   m_TagString: Untagged
   m_Icon: {fileID: 0}

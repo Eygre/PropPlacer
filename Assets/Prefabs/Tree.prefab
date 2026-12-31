@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3889126232274187639}
   - component: {fileID: 8828055656492740161}
   - component: {fileID: 4915597962089317169}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -106,7 +106,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8122340832067976505}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Tree
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -142,7 +142,7 @@ GameObject:
   - component: {fileID: 5603767732375964378}
   - component: {fileID: 5937449132206272156}
   - component: {fileID: 8367217769927280249}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cylinder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
